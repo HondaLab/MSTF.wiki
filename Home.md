@@ -14,7 +14,7 @@ The Mathematical Society of TrafficFlow (MSTF)
 
 論文PDFは各年度毎の[ プログラム ](http://traffic.phys.cs.is.nagoya-u.ac.jp/~mstf/traffic.html)から取得することができます
 
-査読について
+### 査読について
     分野の幅も広がり、講演数も多くなったこともあり、論文・講演の質をより高くするため に、これまでの査読システムを変更いたします。
 
         基本変更点：
